@@ -1,0 +1,87 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-08",
+      "intensity": 7,
+      "contact_minutes": 10,
+      "triggers": [
+        "evening",
+        "work"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "intensity": 6,
+      "contact_minutes": 25,
+      "triggers": [
+        "evening"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "intensity": 8,
+      "contact_minutes": 0,
+      "triggers": [
+        "weekend",
+        "silence"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "intensity": 5,
+      "contact_minutes": 45,
+      "triggers": [
+        "work"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "intensity": 4,
+      "contact_minutes": 60,
+      "triggers": [
+        "evening"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "intensity": 6,
+      "contact_minutes": 20,
+      "triggers": [
+        "silence"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "intensity": 3,
+      "contact_minutes": 75,
+      "triggers": [
+        "walk"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "intensity": 4,
+      "contact_minutes": 40,
+      "triggers": [
+        "evening"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "intensity": 2,
+      "contact_minutes": 90,
+      "triggers": [
+        "walk",
+        "call"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "intensity": 3,
+      "contact_minutes": 55,
+      "triggers": [
+        "call"
+      ]
+    }
+  ]
+}
